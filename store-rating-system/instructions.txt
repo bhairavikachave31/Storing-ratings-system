@@ -1,0 +1,38 @@
+Create a postgresql database
+name it 'store_ratings'
+
+for backend server
+
+>> cd backend
+
+
+Step 1:
+
+create a .env file inside /backend for the app variables
+
+add these below given variables in the .env file
+
+example:
+
+HOST=localhost
+DBUSER=postgres
+PASSWORD=Tushar@2001
+DATABASE=store_ratings
+PORT=5432
+
+
+
+Step 2:
+
+>> npm install
+
+>> node server.js
+
+
+for frontend
+
+>> cd frontend
+
+>> npm install
+
+>> npm run dev
